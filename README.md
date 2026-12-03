@@ -1,6 +1,6 @@
 # Mazen Alhassan
 
-Security Engineering Intern at **Honeywell Aerospace**, incoming AppSec Intern at **Kinaxis · B.I.T. Information Technology at **Carleton University**
+Security Engineering Intern at **Honeywell Aerospace**, incoming AppSec Intern at **Kinaxis** · B.I.T. Information Technology at **Carleton University**
 
 I build security tooling, research vulnerabilities, and work across application, system, network, and AI security.
 
