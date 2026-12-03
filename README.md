@@ -14,8 +14,6 @@ Vulnerability reachability analysis combining software composition analysis, vul
 **[EscapeWatch](https://github.com/Mazen-Alhassan/escapewatch)**  
 Linux container escape detection using eBPF, runtime telemetry, and kernel-level monitoring.
 
-<a href="https://github.com/Mazen-Alhassan/escapewatch"><img src="assets/escapewatch.png" alt="EscapeWatch terminal output: all eight container escape techniques detected, each with severity, container and syscall-to-alert latency" width="640"></a>
-
 **[CANShield](https://github.com/Mazen-Alhassan/CANShield)**  
 Automotive security research and CAN-bus attack detection in C++.
 
