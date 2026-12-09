@@ -4,8 +4,6 @@ Security Engineering Intern at **Honeywell Aerospace**, incoming AppSec Intern a
 
 I build security tooling, research vulnerabilities, and work across application, system, network, and AI security.
 
----
-
 ## Security Projects
 
 **[Sparrow](https://github.com/Mazen-Alhassan/sparrow)**  
