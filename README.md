@@ -6,9 +6,6 @@ I build security tooling, research vulnerabilities, and work across application,
 
 ## Security Projects
 
-**[Sparrow](https://github.com/Mazen-Alhassan/sparrow)**  
-Vulnerability reachability analysis combining software composition analysis, vulnerability intelligence, and static call-graph analysis.
-
 **[EscapeWatch](https://github.com/Mazen-Alhassan/escapewatch)**  
 Linux container escape detection using eBPF, runtime telemetry, and kernel-level monitoring.
 
